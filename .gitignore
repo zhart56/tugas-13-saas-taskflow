@@ -1,0 +1,17 @@
+# Environment - konfigurasi nyata tidak di-commit (Twelve-Factor: Config)
+.env
+.env.local
+
+# Runtime data & log
+data/db.json
+data/*.log
+logs/
+server*.log
+
+# Dependencies - dipasang ulang dari package.json + lock file
+node_modules/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+*.swp
